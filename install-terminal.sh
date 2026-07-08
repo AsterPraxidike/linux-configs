@@ -127,6 +127,7 @@ command = '''
 case "$ID" in
   endeavouros) echo "" ;;
   arch) echo "" ;;
+  alpine) echo "" ;;
   manjaro) echo "" ;;
   raspbian|raspios) echo "" ;;
   ubuntu) echo "" ;;
