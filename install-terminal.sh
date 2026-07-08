@@ -140,6 +140,7 @@ case "$ID" in
   nixos) echo "" ;;
   slackware) echo "" ;;
   freebsd) echo "" ;;
+  alpine) echo "" ;;
   *) echo "" ;;
 esac
 '''
